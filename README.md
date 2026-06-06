@@ -82,8 +82,8 @@ time_sec,robot1_coverage,robot2_coverage,robot3_coverage,global_coverage,map_sta
 ## Quick start
 
 ```bash
-git clone https://github.com/codermery/ros2-slam-evaluation-toolkit.git
-cd ros2-slam-evaluation-toolkit
+git clone https://github.com/codermery/codermery-ros2-slam-evaluation-toolkit.git
+cd codermery-ros2-slam-evaluation-toolkit
 python -m venv .venv
 ```
 
@@ -142,7 +142,7 @@ Generated outputs:
 ## Project structure
 
 ```text
-ros2-slam-evaluation-toolkit/
+codermery-ros2-slam-evaluation-toolkit/
 ├── README.md
 ├── LICENSE
 ├── requirements.txt
