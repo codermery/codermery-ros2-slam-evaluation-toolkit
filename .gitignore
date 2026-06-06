@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+outputs/*.png
+outputs/*.json
+outputs/*.md
+!outputs/.gitkeep
+.DS_Store
+.vscode/
+gcm-diagnose.log
