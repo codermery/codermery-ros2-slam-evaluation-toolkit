@@ -109,6 +109,22 @@ Short flags are also supported:
 python scripts/coverage_evaluator.py -i examples/sample_metrics.csv -o outputs
 ```
 
+## Results at a glance (bundled example)
+
+Running the toolkit on `examples/sample_metrics.csv` (three robots, synthetic coverage log):
+
+| Metric | Value |
+|---|---|
+| Final global coverage | 65.90 % |
+| Coverage AUC score | 0.411 |
+| Mean coverage gain | 1.098 %/s |
+| Time to 50 % coverage | 45.00 s |
+| Time to 70 % / 80 % coverage | not reached |
+| Effective team size score | 0.987 |
+
+![Coverage over time for the bundled example](docs/figures/coverage_plot_example.png)
+*Global and per-robot coverage over time produced by `coverage_evaluator.py` for the bundled example.*
+
 ## Example output
 
 Terminal summary:
