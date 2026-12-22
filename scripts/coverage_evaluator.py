@@ -89,7 +89,7 @@ def normalized_coverage_auc(df: pd.DataFrame) -> float:
     duration = time[-1] - time[0]
     if duration <= 0:
         return 0.0
-    auc = float(np.trapezoid(coverage, time))
+    auc = float((np.trapezoid if hasattr(np, "trapezoid") else np.trapz)(coverage, time))
     return max(0.0, min(1.0, auc / (duration * 100.0)))
 
 
